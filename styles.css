@@ -5,17 +5,25 @@
 }
 
 :root {
-    --primary: #0ea5e9;
-    --dark: #0f172a;
-    --gray: #64748b;
-    --light-gray: #f1f5f9;
+    /* Ninth Story Labs brand tokens (v5) */
+    --midnight: #0B1622;
+    --amber: #F59E0B;
+    --ivory: #FAF8F3;
+    --stone: #E5E1D8;
+    --primary: #9A5900;   /* amber, darkened for text on light backgrounds */
+    --dark: #0B1622;
+    --gray: #475569;
+    --light-gray: #F0EDE6;
+    --font-body: Inter, system-ui, sans-serif;
+    --font-heading: Montserrat, Inter, system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-family: var(--font-body);
     line-height: 1.6;
     color: var(--dark);
-    background: white;
+    background: var(--ivory);
 }
 
 .container {
@@ -413,6 +421,99 @@ footer {
     padding-top: 2rem;
     text-align: center;
     color: #64748b;
+}
+
+/* Brand v5 overrides */
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.03em;
+}
+
+header {
+    background: var(--midnight);
+    border-bottom: 1px solid #ffffff20;
+    padding: 1.25rem 0;
+}
+
+.logo img {
+    width: 225px;
+    max-width: 60vw;
+    height: auto;
+    display: block;
+}
+
+.site-nav a {
+    color: var(--ivory);
+    font-size: 0.9rem;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+    color: var(--amber);
+}
+
+.service-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.service-card,
+.property-card,
+.tag-list li {
+    border-radius: 2px;
+}
+
+.service-card {
+    border-left-color: var(--amber);
+}
+
+.property-card.active {
+    background: white;
+    border-color: var(--stone);
+}
+
+.property-card:hover {
+    border-color: var(--amber);
+    box-shadow: 0 4px 12px rgba(11, 22, 34, 0.08);
+}
+
+.tag-list li {
+    border-color: var(--stone);
+}
+
+.steps li::before {
+    background: var(--midnight);
+    color: var(--amber);
+}
+
+.button {
+    background: var(--amber);
+    color: var(--midnight);
+    border-radius: 3px;
+    font-weight: 700;
+}
+
+.button:hover {
+    background: #D98A06;
+}
+
+.property-link:hover {
+    color: var(--midnight);
+}
+
+footer {
+    background: var(--midnight);
+}
+
+.footer-section h4 {
+    color: var(--amber);
+}
+
+.footer-section p,
+.footer-section a {
+    color: #C5CED8;
 }
 
 /* Responsive */
